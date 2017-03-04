@@ -14,7 +14,8 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <li>Open state rendered</li>
 <li>User interacts with Input box, click, keydown, keypress, etc</li>
 <li>Socket sends/recieves messages to and from the Operator</li>
-</ol></td>
+</ol><br />
+<span><i>i</i> Disconnection attempts to reconnect 10 times before giving up</span></td>
 <td style="border-color:#ffffff;"><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
 </tr></table> 
 
