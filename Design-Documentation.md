@@ -1,17 +1,22 @@
 These pages are intended to elaborate on the design decisions and feature-set built and/or planned for the Embedded Client script (mnml-client)
 
 ### Lifecycle
-![Lifecycle](http://mnml.chat/images/lifecycle.png)
-1.  Page Load
-2.  DOM Content Loaded
-3.  Socket connection to API server
-4.  Closed state rendered
-5.  Socket recieves Operator message or canned initiator
-6.  Callout state rendered
-7.  User interacts with Callout: click, touch
-8.  Open state rendered
-9.  User interacts with Input box, click, keydown, keypress, etc
-10. Socket sends/recieves messages to and from the Operator
+
+<table border="0" style="border: 0;border-color:#ffffff;"><tr>
+<td valign="top"><ol>
+<li>Page Load</li>
+<li>DOM Content Loaded</li>
+<li>Socket connection to API server</li>
+<li>Closed state rendered</li>
+<li>Socket recieves Operator message or canned initiator</li>
+<li>Callout state rendered</li>
+<li>User interacts with Callout: click, touch</li>
+<li>Open state rendered</li>
+<li>User interacts with Input box, click, keydown, keypress, etc</li>
+<li>Socket sends/recieves messages to and from the Operator</li>
+</ol></td>
+<td><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
+</tr></table> 
 
 ### Terminology
 **User**
