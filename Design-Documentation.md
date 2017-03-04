@@ -2,8 +2,8 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 
 ### Lifecycle
 
-<table border="0" style="border: 0;border-color:#ffffff;"><tr style="border: 0;border-color:#ffffff;">
-<td style="border: 0;border-color:#ffffff;" valign="top"><ol>
+<table border="0" style="border-color:#ffffff;"><tr style="border-color:#ffffff;">
+<td style="border-color:#ffffff;" valign="top"><ol>
 <li>Page Load</li>
 <li>DOM Content Loaded</li>
 <li>Socket connection to API server</li>
@@ -15,7 +15,7 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <li>User interacts with Input box, click, keydown, keypress, etc</li>
 <li>Socket sends/recieves messages to and from the Operator</li>
 </ol></td>
-<td style="border: 0;border-color:#ffffff;"><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
+<td style="border-color:#ffffff;"><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
 </tr></table> 
 
 ### Terminology
