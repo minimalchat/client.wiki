@@ -1,7 +1,7 @@
 These pages are intended to elaborate on the design decisions and feature-set built and/or planned for the Embedded Client script (mnml-client)
 
 ### Lifecycle
-
+<style type="text/css">table tr, table td, table th { border: 0; }</style>
 <table border="0" style="border-color:#ffffff;"><tr style="border-color:#ffffff;">
 <td style="border-color:#ffffff;" valign="top"><ol>
 <li>Page Load</li>
