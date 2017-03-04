@@ -6,11 +6,11 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <td style="border-color:#ffffff;" valign="top"><ol>
 <li>Page Load</li>
 <li>DOM Content Loaded</li>
-<li>Socket connection to API server</li>
+<li>Socket attempts connection to API server</li>
 <li>Closed state rendered</li>
 <li>Socket recieves Operator message or canned initiator</li>
 <li>Callout state rendered</li>
-<li>User interacts with Callout: click, touch</li>
+<li>User interacts with Client: click, touch</li>
 <li>Open state rendered</li>
 <li>User interacts with Input box, click, keydown, keypress, etc</li>
 <li>Socket sends/recieves messages to and from the Operator</li>
