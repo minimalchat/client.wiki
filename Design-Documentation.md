@@ -18,8 +18,8 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 </ol><br />
 <span><i>i</i> Disconnection attempts to reconnect 10 times before giving up</span></td>
 <td style="border-color:#ffffff;"><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
-</tr>
-<tr>
+</tr></table>
+<table><tr>
 <td colspan="2"><img src="http://mnml.chat/images/states.png" /></td>
 </tr></table> 
 
