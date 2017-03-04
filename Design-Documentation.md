@@ -1,7 +1,7 @@
 These pages are intended to elaborate on the design decisions and feature-set built and/or planned for the Embedded Client script (mnml-client)
 
 ### Lifecycle
-
+![Lifecycle](http://mnml.chat/images/lifecycle.png)
 1.  Page Load
 2.  DOM Content Loaded
 3.  Socket connection to API server
