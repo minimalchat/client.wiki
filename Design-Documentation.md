@@ -2,7 +2,16 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 
 ### Lifecycle
 
-
+1.  Page Load
+2.  DOM Content Loaded
+3.  Socket connection to API server
+4.  Closed state rendered
+5.  Socket recieves Operator message or canned initiator
+6.  Callout state rendered
+7.  User interacts with Callout: click, touch
+8.  Open state rendered
+9.  User interacts with Input box, click, keydown, keypress, etc
+10. Socket sends/recieves messages to and from the Operator
 
 ### Terminology
 **User**
@@ -11,7 +20,7 @@ Referring to the current user browsing a Minimal Chat enabled webpage, Also refe
 
 **Operator**
 
-The Operator is the person, bot, or integration that receives the communication sent through the Embedded client 
+The Operator is the person, bot, or integration that receives the communication sent through the Embedded client
 script
 
 **Browser/Embedded Client**
