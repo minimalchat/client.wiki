@@ -21,7 +21,7 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 </tr></table>
 <table><tr>
 <td colspan="2"><h2>Wireframes & States</h2>
-<img src="http://mnml.chat/images/states.png" /></td>
+<img src="http://mnml.chat/images/wireframe-client-states.png" /></td>
 </tr></table> 
 
 ### Terminology
