@@ -20,7 +20,7 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <td style="border-color:#ffffff;"><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
 </tr></table>
 <table><tr>
-<td colspan="2"><h3>Wireframe Styles & States</h3>
+<td colspan="2"><h3>Wireframe & States</h3>
 <img src="http://mnml.chat/images/states.png" /></td>
 </tr></table> 
 
