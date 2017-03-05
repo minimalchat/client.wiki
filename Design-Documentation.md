@@ -3,7 +3,7 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <style type="text/css">table tr, table td, table th { border: 0; }</style>
 <table border="0" style="border-color:#ffffff;"><tr style="border-color:#ffffff;">
 <td style="border-color:#ffffff;" valign="top">
-<h3>Lifecycle</h3>
+<h2>Lifecycle</h2>
 <ol>
 <li>Page Load</li>
 <li>DOM Content Loaded</li>
@@ -20,7 +20,7 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <td style="border-color:#ffffff;"><img src="http://mnml.chat/images/lifecycle.png" style="float:right" /></td>
 </tr></table>
 <table><tr>
-<td colspan="2"><h3>Wireframes & States</h3>
+<td colspan="2"><h2>Wireframes & States</h2>
 <img src="http://mnml.chat/images/states.png" /></td>
 </tr></table> 
 
